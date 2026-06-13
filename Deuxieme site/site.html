@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ÉLÉGANCE — Boutique de Mode</title>
+  <link rel="stylesheet" href="style1.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+
+  <nav class="navbar">
+    <div class="logo">
+     
+      <span class="logo-text">ÉLÉGANCE</span>
+    </div>
+
+    <ul class="nav-liens">
+      <li><a href="#accueil">Accueil</a></li>
+      <li><a href="#nouveautes">Nouveautés</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#apropos">À Propos</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+
+  </nav>
+
+
+
+  <section class="hero" id="accueil">
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?w=1400&q=80" alt="Mode Élégance"/>
+      <div class="hero-overlay"></div>
+    </div>
+
+    <div class="hero-contenu">
+
+      <h1 class="hero-titre">
+        L'Élégance à<br/>
+        <span class="texte-or">Votre Portée</span>
+      </h1>
+      <a href="#collections" class="btn-principal">
+        Découvrir ➜
+      </a>
+    </div>
+
+
+    <div class="barre-recherche">
+      <div class="champ">
+        <span>🔍</span>
+        <input type="text" placeholder="Rechercher un vêtement..."/>
+      </div>
+      <div class="champ">
+        <span>👗</span>
+        <select>
+          <option>Catégorie</option>
+          <option>Robes</option>
+          <option>Vestes</option>
+          <option>Pantalons</option>
+          <option>Chemises</option>
+          <option>Accessoires</option>
+        </select>
+      </div>
+      <div class="champ">
+        <span>💰</span>
+        <select>
+          <option>Budget</option>
+          <option>Moins de 50€</option>
+          <option>50€ – 150€</option>
+          <option>Plus de 150€</option>
+        </select>
+      </div>
+      <button class="btn-recherche">Rechercher</button>
+    </div>
+  </section>
+
+
+  <section class="section-nouveautes" id="nouveautes">
+
+    <div class="en-tete-section">
+      <div>
+        <h2 class="titre-section">Nouveautés</h2>
+        <p class="sous-titre-section">Les dernières pièces ajoutées à notre collection</p>
+      </div>
+      <a href="#collections" class="voir-tout">
+        <span><─</span>
+        <div class="cercle-btn">➜</div>
+      </a>
+    </div>
+
+    <div class="grille-habits">
+
+      <div class="carte-habit">
+        <div class="carte-image">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=500&q=80" alt="Robe de Soirée"/>
+          <div class="badge">Nouveau</div>
+          <div class="survol-actions">
+            <a href="#" class="btn-panier">🛒 Ajouter</a>
+          </div>
+        </div>
+        <div class="carte-info">
+          <p class="habit-nom">Robe de Soirée Dorée</p>
+          <p class="habit-categorie">📍 Robes</p>
+          <p class="habit-prix"><strong>89 €</strong></p>
+          <div class="etoiles">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="carte-habit">
+        <div class="carte-image">
+          <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=500&q=80" alt="Veste en Cuir"/>
+          <div class="badge badge-promo">-20%</div>
+          <div class="survol-actions">
+            <a href="#" class="btn-panier">🛒 Ajouter</a>
+          </div>
+        </div>
+        <div class="carte-info">
+          <p class="habit-nom">Veste en Cuir Noir</p>
+          <p class="habit-categorie">📍 Vestes</p>
+          <p class="habit-prix"><span class="ancien-prix">120 €</span> <strong>96 €</strong></p>
+          <div class="etoiles">★★★★☆</div>
+        </div>
+      </div>
+
+      <div class="carte-habit">
+        <div class="carte-image">
+          <img src="https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?w=500&q=80" alt="Chemise Blanche"/>
+          <div class="survol-actions">
+            <a href="#" class="btn-panier">🛒 Ajouter</a>
+          </div>
+        </div>
+        <div class="carte-info">
+          <p class="habit-nom">Chemise Élégante Blanche</p>
+          <p class="habit-categorie">📍 Chemises</p>
+          <p class="habit-prix"><strong>55 €</strong></p>
+          <div class="etoiles">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="carte-habit">
+        <div class="carte-image">
+          <img src="https://images.unsplash.com/photo-1506629082955-511b1aa562c8?w=500&q=80" alt="Manteau Beige"/>
+          <div class="badge">Exclusif</div>
+          <div class="survol-actions">
+            <a href="#" class="btn-panier">🛒 Ajouter</a>
+          </div>
+        </div>
+        <div class="carte-info">
+          <p class="habit-nom">Manteau Long Beige</p>
+          <p class="habit-categorie">📍 Manteaux</p>
+          <p class="habit-prix"><strong>175 €</strong></p>
+          <div class="etoiles">★★★★★</div>
+        </div>
+      </div>
+
+      <div class="carte-habit">
+        <div class="carte-image">
+          <img src="https://images.unsplash.com/photo-1542060748-10c28b62716f?w=500&q=80" alt="Pantalon Tailleur"/>
+          <div class="survol-actions">
+            <a href="#" class="btn-panier">🛒 Ajouter</a>
+          </div>
+        </div>
+        <div class="carte-info">
+          <p class="habit-nom">Pantalon Tailleur Noir</p>
+          <p class="habit-categorie">📍 Pantalons</p>
+          <p class="habit-prix"><strong>78 €</strong></p>
+          <div class="etoiles">★★★★☆</div>
+        </div>
+      </div>
+
+      <div class="carte-habit">
+        <div class="carte-image">
+          <img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?w=500&q=80" alt="Robe Blanche"/>
+          <div class="badge badge-promo">-15%</div>
+          <div class="survol-actions">
+            <a href="#" class="btn-panier">🛒 Ajouter</a>
+          </div>
+        </div>
+        <div class="carte-info">
+          <p class="habit-nom">Robe d'Été Légère</p>
+          <p class="habit-categorie">📍 Robes</p>
+          <p class="habit-prix"><span class="ancien-prix">70 €</span> <strong>60 €</strong></p>
+          <div class="etoiles">★★★★★</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <section class="section-collections" id="collections">
+    <h2 class="titre-section centre">Nos Collections</h2>
+    <p class="sous-titre-section centre">Une sélection soigneuse pour chaque occasion</p>
+
+    <div class="grille-collections">
+
+      <div class="carte-collection grande">
+        <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=800&q=80" alt="Collection Femme"/>
+        <div class="collection-overlay">
+          <h3>Collection Femme</h3>
+          <p>Robes, tailleurs, et plus</p>
+          <a href="#" class="btn-collection">Explorer ➜</a>
+        </div>
+      </div>
+
+      <div class="carte-collection">
+        <img src="https://images.unsplash.com/photo-1617127365659-c47fa864d8bc?w=600&q=80" alt="Collection Homme"/>
+        <div class="collection-overlay">
+          <h3>Collection Homme</h3>
+          <p>Costumes, chemises et vestes</p>
+          <a href="#" class="btn-collection">Explorer ➜</a>
+        </div>
+      </div>
+
+      <div class="carte-collection">
+        <img src="https://images.unsplash.com/photo-1445205170230-053b83016050?w=600&q=80" alt="Accessoires"/>
+        <div class="collection-overlay">
+          <h3>Accessoires</h3>
+          <p>Sacs, ceintures, bijoux</p>
+          <a href="#" class="btn-collection">Explorer ➜</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="section-pourquoi" id="apropos">
+    <h2 class="titre-section centre">Pourquoi Nous Choisir ?</h2>
+    <p class="sous-titre-section centre">La qualité, le style et le service avant tout</p>
+
+    <div class="image-principale">
+      <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200&q=80" alt="Notre Boutique"/>
+      <div class="badge-image">
+        <span class="badge-num">#1</span>
+        <span class="badge-label">Boutique<br/>de Mode</span>
+      </div>
+    </div>
+
+    <div class="grille-avantages">
+
+      <div class="carte-avantage">
+        <div class="icone-avantage">👗</div>
+        <div class="texte-avantage">
+          <h3>Mode Authentique</h3>
+          <ul>
+            <li>✔ Vêtements de créateurs certifiés</li>
+            <li>✔ Matières naturelles et durables</li>
+            <li>✔ Couture française de qualité</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="carte-avantage">
+        <div class="icone-avantage">🚚</div>
+        <div class="texte-avantage">
+          <h3>Service Premium</h3>
+          <ul>
+            <li>✔ Livraison gratuite dès 80€</li>
+            <li>✔ Retours faciles sous 30 jours</li>
+            <li>✔ Conseils personnalisés gratuits</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="section-stats">
+    <div class="contenu-stats">
+      <h2 class="titre-section">À Propos de Nous</h2>
+      <p class="sous-titre-section">
+        Depuis 2010, ÉLÉGANCE habille les femmes et hommes qui cherchent
+        le parfait équilibre entre style et confort. Chaque pièce est
+        sélectionnée avec soin pour vous offrir le meilleur de la mode.
+      </p>
+      <a href="#contact" class="btn-principal">En Savoir Plus ➜</a>
+    </div>
+
+    <div class="grille-stats">
+      <div class="carte-stat">
+        <span class="stat-chiffre">15+</span>
+        <span class="stat-label">Années d'Expérience</span>
+      </div>
+      <div class="carte-stat">
+        <span class="stat-chiffre">8K+</span>
+        <span class="stat-label">Clients Satisfaits</span>
+      </div>
+      <div class="carte-stat">
+        <span class="stat-chiffre">4.8</span>
+        <span class="stat-label">Note Globale ⭐</span>
+      </div>
+    </div>
+  </section>
+
+
+  <footer class="footer">
+   
+
+    <div class="footer-bas">
+      <p>© 2026 ÉLÉGANCE Boutique. Tous droits réservés.</p>
+      <p class="slogan-footer">L'élégance n'est pas une option, c'est un art.</p>
+    </div>
+  </footer>
+
+</body>
+</html>

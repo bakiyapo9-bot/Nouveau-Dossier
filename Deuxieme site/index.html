@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mercedes-Benz Luxe</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,600&family=Jost:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+
+</head>
+<body>
+
+
+  <header class="navbar">
+
+    <div class="logo">
+      <img src="https://assets.oneweb.mercedes-benz.com/plugin/hp-assets/latest/images/brands/mercedes-benz/logo.svg" alt="Logo Mercedes-Benz"/>
+      <span>Mercedes<span class="or">-Benz</span></span>
+    </div>
+
+    <nav>
+      <a href="#hero">Accueil</a>
+      <a href="#modeles">Modèles</a>
+      <a href="#pourquoi">Services</a>
+      <a href="#apropos">À Propos</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+  </header>
+
+ 
+ 
+  <section class="hero" >
+
+    <video class="hero-video" autoplay muted loop playsinline>
+      <source src="hero-video.mp4" type="video/mp4"/>
+    </video>
+
+   
+    <div class="hero-content ">
+      <h1 class="hero-title">
+        Le Summum du<br/>
+        <span class="gold">Luxe Mercedes</span><br/>
+        vous attend
+      </h1>
+      <a href="models.html" class="btn-primary">Nos formule ──></a>
+    </div>
+
+   
+    <div class="search-bar  animate-fade-up" style="animation-delay:1.1s">
+
+      <div class="search-field">
+        
+        <input type="text" placeholder="Rechercher un modèle..."/>
+      </div>
+
+      <div class="search-field">
+        
+        <select>
+          <option>Gamme</option>
+          <option>Classe E</option>
+          <option>Classe S</option>
+          <option>AMG</option>
+          <option>Maybach</option>
+          <option>GLE</option>
+        </select>
+      </div>
+
+      <div class="search-field">
+        
+        <select>
+          <option>Budget</option>
+          <option> < 100 000 €</option>
+          <option>100 000 – 200 000 €</option>
+          <option> > 200 000 €</option>
+        </select>
+      </div>
+
+      <button class="btn-search">Rechercher</button>
+    </div>
+
+  </section>
+
+
+ 
+  <section class="models-section" id="modeles">
+
+    <div class="section-header">
+      <div>
+        <h2 class="section-title">Modèles Phares</h2>
+        <p class="section-sub">Une collection exceptionnelle pour les connaisseurs les plus exigeants</p>
+      </div>
+      <a href="#" class="see-all">
+        <div class="circle-btn"><──</div>
+        <div class="circle-btn">──></div>
+      </a>
+    </div>
+
+   
+    <div class="cars-grid">
+
+      <a href="#galerie-maybach" class="car-card" >
+        <div class="car-img-wrap">
+          <img src="WhatsApp Image 2026-05-12 at 23.10.36 (1).jpeg" alt="Mercedes Maybach S-Class"/>
+          <div class="car-badge">Exclusif</div>
+        </div>
+        <div class="car-info">
+          <p class="car-name">Maybach S-Class</p>
+          <p class="car-price">À partir de <strong>220 000 €</strong></p>
+          <div class="car-specs">
+            <span>V12 • 621 ch</span>
+            <span>0–100 : 4.8s</span>
+          </div>
+          <span class="car-hint">🖼 Voir les photos</span>
+        </div>
+      </a>
+
+     
+      <a href="#galerie-amg" class="car-card" >
+        <div class="car-img-wrap">
+          <img src="WhatsApp Image 2026-05-16 at 00.43.29.jpeg" alt="Mercedes AMG GT"/>
+          <div class="car-badge car-badge--amg">AMG</div>
+        </div>
+        <div class="car-info">
+          <p class="car-name">AMG GT 63 S</p>
+          <p class="car-price">À partir de <strong>175 000 €</strong></p>
+          <div class="car-specs">
+            <span>V8 Biturbo • 639 ch</span>
+            <span>0–100 : 3.2s</span>
+          </div>
+          <span class="car-hint">🖼 Voir les photos</span>
+        </div>
+      </a>
+
+    
+      <a href="#galerie-gle" class="car-card" >
+        <div class="car-img-wrap">
+          <img src="WhatsApp Image 2026-05-16 at 01.38.06.jpeg" alt="Mercedes GLE"/>
+          <div class="car-badge car-badge--suv">SUV</div>
+        </div>
+        <div class="car-info">
+          <p class="car-name">GLE 63 AMG</p>
+          <p class="car-price">À partir de <strong>145 000 €</strong></p>
+          <div class="car-specs">
+            <span>V8 • 612 ch</span>
+            <span>0–100 : 3.8s</span>
+          </div>
+          <span class="car-hint">🖼 Voir les photos</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+
+
+  <div class="galerie" id="galerie-maybach">
+    <div class="galerie-boite">
+
+     
+      <a href="#" class="galerie-fermer">fermer</a>
+
+      <h2 class="galerie-titre">Maybach S-Class</h2>
+      <p class="galerie-prix">À partir de 220 000 €</p>
+
+     
+      <div class="galerie-photos">
+        <img src="WhatsApp Image 2026-05-12 at 23.10.36 (1).jpeg" alt="Maybach photo principale"/>
+      </div>
+
+      
+      <div class="galerie-miniatures">
+        <img src="WhatsApp Image 2026-05-17 at 00.36.51 (2).jpeg" alt="Maybach photo 1"/>
+        <img src="WhatsApp Image 2026-05-17 at 00.36.52 (1).jpeg" alt="Maybach photo 2"/>
+        <img src="WhatsApp Image 2026-05-17 at 00.36.52.jpeg" alt="Maybach photo 3"/>
+        <img src="WhatsApp Image 2026-05-17 at 00.36.52 (2).jpeg" alt="Maybach photo 3"/>
+      </div>
+
+      
+      <div class="galerie-specs">
+        <span>V12 • 621 ch</span>
+        <span>0–100 km/h : 4.8s</span>
+        <span>Transmission automatique</span>
+        <span>Luxe ultime</span>
+      </div>
+
+    </div>
+  </div>
+
+  
+  <div class="galerie" id="galerie-amg">
+    <div class="galerie-boite">
+
+      <a href="#" class="galerie-fermer">fermer</a>
+
+      <h2 class="galerie-titre">AMG GT 63 S</h2>
+      <p class="galerie-prix">À partir de 175 000 €</p>
+
+      <div class="galerie-photos">
+        <img src="WhatsApp Image 2026-05-16 at 00.43.29.jpeg" alt="AMG photo principale"/>
+      </div>
+
+      <div class="galerie-miniatures">
+        <img src="WhatsApp Image 2026-05-17 at 00.36.50.jpeg" alt="AMG photo 1"/>
+        <img src="WhatsApp Image 2026-05-17 at 00.36.51 (1).jpeg" alt="AMG photo 2"/>
+        <img src="WhatsApp Image 2026-05-17 at 00.36.51.jpeg" alt="AMG photo 3"/>
+      </div>
+
+      <div class="galerie-specs">
+        <span>V8 Biturbo • 639 ch</span>
+        <span>0–100 km/h : 3.2s</span>
+        <span>4MATIC+</span>
+        <span>Performance pure</span>
+      </div>
+
+    </div>
+  </div>
+
+ 
+  <div class="galerie" id="galerie-gle">
+    <div class="galerie-boite">
+
+      <a href="#" class="galerie-fermer">fermer</a>
+
+      <h2 class="galerie-titre">GLE 63 AMG</h2>
+      <p class="galerie-prix">À partir de 145 000 €</p>
+
+      <div class="galerie-photos">
+        <img src="WhatsApp Image 2026-05-16 at 01.38.06.jpeg" alt="GLE photo principale"/>
+      </div>
+
+      <div class="galerie-miniatures">
+        <img src="WhatsApp Image 2026-05-17 at 00.36.52 (3).jpeg" alt="GLE photo 1"/>
+        <img src="WhatsApp Image 2026-05-17 at 00.36.53 (1).jpeg" alt="GLE photo 2"/>
+        <img src="WhatsApp Image 2026-05-17 at 00.36.53.jpeg" alt="GLE photo 3"/>
+      </div>
+
+      <div class="galerie-specs">
+        <span>V8 • 612 ch</span>
+        <span>0–100 km/h : 3.8s</span>
+        <span>SUV haute performance</span>
+        <span>Tout-terrain de luxe</span>
+      </div>
+
+    </div>
+  </div>
+
+
+  
+  <section class="why-section" id="pourquoi">
+
+    <h2 class="section-title">Pourquoi Nous Choisir ?</h2>
+    <p class="section-sub">L'excellence est notre standard, votre satisfaction notre mission</p>
+
+    <div class="why-main-img">
+      <img src="WhatsApp Image 2026-05-12 at 23.10.38.jpeg" alt="Showroom Mercedes"/>
+      <div class="why-img-badge">
+        <span class="badge-num">#1</span>
+        <span class="badge-label">Concessionnaire<br/>Luxe</span>
+      </div>
+    </div>
+
+    <div class="why-cards">
+
+      <div class="why-card">
+        <div class="why-icon">
+         
+        </div>
+        <div class="why-text">
+          <h3>Authenticité Certifiée</h3>
+          <ul>
+            <li>✓ Véhicules 100% originaux Mercedes-Benz</li>
+            <li>✓ Certification constructeur garantie</li>
+            <li>✓ Historique complet de chaque véhicule</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">
+         
+        </div>
+        <div class="why-text">
+          <h3>Service Premium 360°</h3>
+          <ul>
+            <li>✓ Essai à domicile sur rendez-vous</li>
+            <li>✓ Financement sur mesure disponible</li>
+            <li>✓ Livraison internationale assurée</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+
+  <section class="about-section" id="apropos">
+
+    <h2 class="section-title">À Propos de Nous</h2>
+    <p class="section-sub">
+      Depuis plus de deux décennies, nous sommes le partenaire de référence
+      pour les amateurs de l'excellence automobile Mercedes-Benz.
+      Notre passion pour l'automobile de prestige se reflète dans
+      chaque interaction avec nos clients d'exception.
+    </p>
+    <a href="#contact" class="btn-primary">En Savoir Plus ──></a>
+
+    <div class="stats-grid">
+      <div class="stat-card">
+        <span class="stat-num">25<span class="stat-plus">+</span></span>
+        <span class="stat-label">Années d'Expérience</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">2K<span class="stat-plus">+</span></span>
+        <span class="stat-label">Clients Satisfaits</span>
+      </div>
+      <div class="stat-card">
+        <span class="stat-num">4.9</span>
+        <span class="stat-label">Note Globale</span>
+      </div>
+    </div>
+
+  </section>
+
+  <footer id="contact">
+   <div class="footer-bottom">
+    <p>© 2026 Mercedes-Benz Luxe. Tous droits réservés.</p>
+    <button>Nous Contacter</button>
+   </div> 
+    
+  </footer>
+
+
+</body>
+</html>
